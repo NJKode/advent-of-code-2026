@@ -14,19 +14,6 @@ import day09.python.solution as day09
 import day10.python.solution as day10
 import day11.python.solution as day11
 import day12.python.solution as day12
-import day13.python.solution as day13
-import day14.python.solution as day14
-import day15.python.solution as day15
-import day16.python.solution as day16
-import day17.python.solution as day17
-import day18.python.solution as day18
-import day18.python.solution as day19
-import day20.python.solution as day20
-import day21.python.solution as day21
-import day22.python.solution as day22
-import day23.python.solution as day23
-import day24.python.solution as day24
-import day25.python.solution as day25
 
 
 @click.command()
@@ -67,7 +54,6 @@ def runner(day, part, test, debug):
     except Exception:
         print(f"No python solutions for day {day_string} part {part}.")
         return
-
 
     start = time.time()
     answer = solution(input)
